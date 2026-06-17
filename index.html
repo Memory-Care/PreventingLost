@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中國附醫 — 病人協尋</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: #f0f4f8;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    padding: 24px 16px;
+  }
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 24px rgba(0,0,0,0.08);
+    max-width: 420px;
+    width: 100%;
+    overflow: hidden;
+    align-self: flex-start;
+  }
+  .header {
+    background: #1a5276;
+    color: #fff;
+    padding: 20px 24px;
+    text-align: center;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .header p {
+    font-size: 13px;
+    margin-top: 4px;
+    opacity: 0.8;
+  }
+  .body {
+    padding: 28px 24px;
+  }
+  .msg {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #1a1a1a;
+    text-align: center;
+    word-break: keep-all;
+  }
+  .msg .highlight {
+    color: #c0392b;
+    font-weight: 700;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid #e8e8e8;
+    margin: 24px 0;
+  }
+  .phone-section {
+    text-align: center;
+  }
+  .phone-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+  }
+  .phone-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    margin-bottom: 10px;
+    transition: opacity 0.2s;
+  }
+  .phone-btn:active { opacity: 0.7; }
+  .phone-primary {
+    background: #1a5276;
+    color: #fff;
+  }
+  .phone-secondary {
+    background: #c0392b;
+    color: #fff;
+  }
+  .ext {
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+    margin-top: 4px;
+    margin-bottom: 16px;
+  }
+  .footer {
+    text-align: center;
+    padding: 16px 24px 20px;
+    font-size: 12px;
+    color: #999;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <h1>中國附醫 — 病人協尋</h1>
+    <p>神經科</p>
+  </div>
+  <div class="body">
+    <div class="msg">
+      我是中國附醫神經科病人<br>
+      我來做檢查／看門診<br>
+      <span class="highlight">我迷路了</span><br>
+      請幫我打名牌上的電話<br>
+      或撥 110<br>
+      謝謝您幫忙
+    </div>
+    <hr class="divider">
+    <div class="phone-section">
+      <div class="phone-label">點擊下方按鈕可直接撥號</div>
+      <a href="tel:04-22052121,17197" class="phone-btn phone-primary">
+        📞 04-22052121 轉 17197
+      </a>
+      <a href="tel:04-22052121,17262" class="phone-btn phone-primary">
+        📞 04-22052121 轉 17262
+      </a>
+      <a href="tel:110" class="phone-btn phone-secondary">
+        🚨 110 報警
+      </a>
+    </div>
+  </div>
+  <div class="footer">中國醫藥大學附設醫院 神經科</div>
+</div>
+</body>
+</html>
